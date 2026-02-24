@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.json
+accounts.json
+__pycache__/
+*.pyc
+.env
+.env.local
+chat-ui/
+*.tar.gz
